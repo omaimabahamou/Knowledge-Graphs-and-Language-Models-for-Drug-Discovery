@@ -1,0 +1,135 @@
+[
+    {
+      "smiles": "BCC(=O)OC(CC(=O)[O-])C[N+](C)(C)C",
+      "molecular_weight": 203.23799999999997,
+      "logP": -1.2356999999999976,
+      "hydrogen_bond_acceptors": 4,
+      "hydrogen_bond_donors": 0,
+      "Lipinski": 4.0,
+      "QED": 0.4140603290469362,
+      "stereo_centers": 1,
+      "tpsa": 66.43,
+      "AMES": 0.029569004510995
+    },
+    {
+      "smiles": "CC(C)(CO)C(=O)C(=O)O",
+      "molecular_weight": 146.142,
+      "logP": -0.3414000000000002,
+      "hydrogen_bond_acceptors": 3,
+      "hydrogen_bond_donors": 2,
+      "Lipinski": 4.0,
+      "QED": 0.5339002613094836,
+      "stereo_centers": 0,
+      "tpsa": 74.6,
+      "AMES": 0.05272648995
+    },
+    {
+      "smiles": "CC(C)C(=O)C(=O)O",
+      "molecular_weight": 116.11599999999997,
+      "logP": 0.2961,
+      "hydrogen_bond_acceptors": 2,
+      "hydrogen_bond_donors": 1,
+      "Lipinski": 4.0,
+      "QED": 0.5275644100021831,
+      "stereo_centers": 0,
+      "tpsa": 54.370000000000005,
+      "AMES": 0.05272648995
+    },
+    {
+      "smiles": "C[N+](C)(C)CC(CC(=O)O)O",
+      "molecular_weight": 162.209,
+      "logP": -0.4717999999999998,
+      "hydrogen_bond_acceptors": 2,
+      "hydrogen_bond_donors": 2,
+      "Lipinski": 4.0,
+      "QED": 0.5492827296427956,
+      "stereo_centers": 1,
+      "tpsa": 57.53,
+      "AMES": 0.00214647017419338
+    },
+    {
+      "smiles": "CC(=O)CC(=O)O",
+      "molecular_weight": 102.08899999999998,
+      "logP": 0.05009999999999998,
+      "hydrogen_bond_acceptors": 2,
+      "hydrogen_bond_donors": 1,
+      "Lipinski": 4.0,
+      "QED": 0.5009964994211065,
+      "stereo_centers": 0,
+      "tpsa": 54.370000000000005,
+      "AMES": 0.0
+    },
+    {
+      "smiles": "C1=CC=C(C=C1)CCC(=O)O",
+      "molecular_weight": 150.177,
+      "logP": 1.7038,
+      "hydrogen_bond_acceptors": 1,
+      "hydrogen_bond_donors": 1,
+      "Lipinski": 4.0,
+      "QED": 0.7116430298202238,
+      "stereo_centers": 0,
+      "tpsa": 37.3,
+      "AMES": 0.02869676798582077
+    },
+    {
+      "smiles": "CC(=O)OCC[N+](C)(C)C",
+      "molecular_weight": 146.21,
+      "logP": 0.25570000000000004,
+      "hydrogen_bond_acceptors": 2,
+      "hydrogen_bond_donors": 0,
+      "Lipinski": 4.0,
+      "QED": 0.4213777873274688,
+      "stereo_centers": 0,
+      "tpsa": 26.3,
+      "AMES": 0.0295569927431643
+    },
+    {
+      "smiles": "C(CCN=C(N)N)CN",
+      "molecular_weight": 130.195,
+      "logP": -1.0012999999999992,
+      "hydrogen_bond_acceptors": 2,
+      "hydrogen_bond_donors": 3,
+      "Lipinski": 4.0,
+      "QED": 0.2587902269949268,
+      "stereo_centers": 0,
+      "tpsa": 90.41999999999999,
+      "AMES": 0.116166723519
+    },
+    {
+      "smiles": "C1(C(=O)NC(=O)N1)NC(=O)N",
+      "molecular_weight": 158.117,
+      "logP": -2.1798,
+      "hydrogen_bond_acceptors": 3,
+      "hydrogen_bond_donors": 4,
+      "Lipinski": 4.0,
+      "QED": 0.32513814859281254,
+      "stereo_centers": 1,
+      "tpsa": 113.32000000000001,
+      "AMES": 0.1670398149639
+    },
+    {
+      "smiles": "[NH4+]",
+      "molecular_weight": 18.039,
+      "logP": 0.3762,
+      "hydrogen_bond_acceptors": 0,
+      "hydrogen_bond_donors": 1,
+      "Lipinski": 4.0,
+      "QED": 0.3932132102438689,
+      "stereo_centers": 0,
+      "tpsa": 36.5,
+      "AMES": 0.057071463018655774
+    },
+    {
+      "smiles": "C[N+](C)(C)CC(=O)O",
+      "molecular_weight": 118.15599999999998,
+      "logP": -0.22280000000000016,
+      "hydrogen_bond_acceptors": 1,
+      "hydrogen_bond_donors": 1,
+      "Lipinski": 4.0,
+      "QED": 0.5087419812269736,
+      "stereo_centers": 0,
+      "tpsa": 37.3,
+      "AMES": 0.00
+    }
+  ]
+  
